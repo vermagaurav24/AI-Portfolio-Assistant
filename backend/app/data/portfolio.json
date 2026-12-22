@@ -1,0 +1,40 @@
+{
+    "profile": {
+        "name": "Gaurav Verma",
+        "role": "AI Engineer",
+        "location": "New York",
+        "summary": "Passionate AI developer interested in building LLM-powered applications."
+    },
+
+    "skills": [
+        "Python",
+        "FastAPI",
+        "Prompt Engineering",
+        "LLMs",
+        "Pydantic",
+        "JSON",
+        "React"
+    ],
+
+    "projects": [
+        {
+            "name": "AI Chatbot",
+            "description": "An AI-powered chatbot using OpenAI API and FastAPI.",
+            "technologies": ["Python", "FastAPI", "OpenAI"]
+        },
+        {
+            "name": "Portfolio Assistant",
+            "description": "A personal AI portfolio assistant.",
+            "technologies": ["Python", "LLMs", "React"]
+        }
+    ],
+
+    "experience": [
+        {
+            "company": "ABC Technologies",
+            "role": "Python Developer",
+            "duration": "2024 - 2025",
+            "description": "Worked on backend development and API integration."
+        }
+    ]
+}
