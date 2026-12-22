@@ -73,7 +73,7 @@ function Home() {
             </a>
 
             <a
-                href="http://127.0.0.1:8000/resume/download"
+                href={`${import.meta.env.VITE_API_URL}/resume/download`}
                 className="btn btn-secondary"
             >
                 Download Resume <Download size={18} />
