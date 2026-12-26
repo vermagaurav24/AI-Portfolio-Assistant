@@ -94,9 +94,9 @@ const handleSend = async (e) => {
           </div>
         </div>
 
-        <span className="online-indicator">
-          Online
-        </span>
+      <span className={`online-indicator ${loading ? "connecting" : ""}`}>
+        {loading ? "Connecting..." : "Ready to chat"}
+      </span>
       </div>
 
       <div className="chatbot-messages" ref={chatMessagesRef}>
@@ -106,7 +106,7 @@ const handleSend = async (e) => {
             <h3>Hello! 👋</h3>
             <p>
               Welcome to my portfolio!
-              Ask me about my skills, projects,
+              Ask me about my skills, projects,git commit -m "Improve frontend loading and backend connection handling"
               experience, or anything else.
             </p>
           </div>

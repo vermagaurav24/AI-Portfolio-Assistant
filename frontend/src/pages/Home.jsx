@@ -23,39 +23,52 @@ function Home() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
-  useEffect(() => {
-    const loadPortfolio = async () => {
-      try {
-        const [profileData, skillsData, projectsData, experienceData] =
-          await Promise.all([
-            getProfile(),
-            getSkills(),
-            getProjects(),
-            getExperience(),
-          ]);
+const loadPortfolio = async () => {
+  setLoading(true);
+  setError("");
 
-        setProfile(profileData);
-        setSkills(skillsData.skills || []);
-        setProjects(projectsData.projects || []);
-        setExperience(experienceData.experience || []);
-      } catch (err) {
-        setError("Unable to load portfolio information.");
-      } finally {
-        setLoading(false);
-      }
-    };
+  try {
+    const [profileData, skillsData, projectsData, experienceData] =
+      await Promise.all([
+        getProfile(),
+        getSkills(),
+        getProjects(),
+        getExperience(),
+      ]);
 
-    loadPortfolio();
-  }, []);
+    setProfile(profileData);
+    setSkills(skillsData.skills || []);
+    setProjects(projectsData.projects || []);
+    setExperience(experienceData.experience || []);
+  } catch (err) {
+    setError("Unable to connect to the portfolio server. Please try again.");
+  } finally {
+    setLoading(false);
+  }
+};
 
-  if (loading) return <p className="loading">Loading portfolio...</p>;
+useEffect(() => {
+  loadPortfolio();
+}, []);
 
-  if (error) return <p className="error">{error}</p>;
+  // if (loading) return <p className="loading">Loading portfolio...</p>;
+
+  // if (error) return <p className="error">{error}</p>;
 
   return (
     <main>
       <section id="home" className="hero section">
         <div className="hero-content">
+          {loading && (
+            <p className="loading">Connecting to portfolio...</p>
+          )}
+
+          {error && (
+            <div className="error">
+              <p>{error}</p>
+              <button onClick={loadPortfolio}>Try Again</button>
+            </div>
+          )}
           <p className="eyebrow">HELLO, I'M</p>
 
           <h1>
