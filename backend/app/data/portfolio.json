@@ -2,17 +2,19 @@
     "profile": {
         "name": "Gaurav Verma",
         "role": "AI Engineer",
-        "location": "New York",
+        "location": "Bangalore",
         "summary": "Passionate AI developer interested in building LLM-powered applications."
     },
 
     "skills": [
         "Python",
         "FastAPI",
-        "Prompt Engineering",
+        "RAG",
         "LLMs",
-        "Pydantic",
-        "JSON",
+        "SQL",
+        "Vector Database",
+        "REST APIs",
+        "Prompt Engineering",
         "React"
     ],
 
@@ -20,21 +22,21 @@
         {
             "name": "AI Chatbot",
             "description": "An AI-powered chatbot using OpenAI API and FastAPI.",
-            "technologies": ["Python", "FastAPI", "OpenAI"]
+            "technologies": ["Python", "FastAPI", "OpenAI", "RAG", "Vector Database"]
         },
         {
             "name": "Portfolio Assistant",
             "description": "A personal AI portfolio assistant.",
-            "technologies": ["Python", "LLMs", "React"]
+            "technologies": ["Python", "LLMs", "FastAPI", "React"]
         }
     ],
 
     "experience": [
         {
-            "company": "ABC Technologies",
-            "role": "Python Developer",
-            "duration": "2024 - 2025",
-            "description": "Worked on backend development and API integration."
+            "company": "mPokket",
+            "role": "Associate Data Scientist",
+            "duration": "March 2026 - Current",
+            "description": "Worked on Automation of model building process."
         }
     ]
 }
